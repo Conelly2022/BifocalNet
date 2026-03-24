@@ -15,9 +15,6 @@
 - [Dataset Preparation](#dataset-preparation)
 - [Training](#training)
 - [Inference](#inference)
-- [Results](#results)
-- [Citation](#citation)
-- [License](#license)
 
 ## Installation
 
