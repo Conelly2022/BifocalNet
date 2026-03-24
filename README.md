@@ -26,9 +26,12 @@ pip install -r requirement.txt
 
 ## Dataset Preparation
 The 3D-IOSSeg dataset we proposed can be obtained at the following link: https://reurl.cc/0vjLXY
+
+```
 data/
 ├── train/      # train.ply files
 ├── test/       # test.ply files
+```
 
 ##  Training
 
