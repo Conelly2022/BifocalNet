@@ -6,3 +6,6 @@ numpy>=1.24.0
 pandas>=2.0.0
 tqdm
 scikit-learn
+trimesh
+tensorboardX
+scipy
